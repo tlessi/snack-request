@@ -1,0 +1,13 @@
+{
+  "name": "duck-pond-snack-board",
+  "version": "1.0.0",
+  "description": "Duck Pond Snack Request Board — Cloudflare Workers + Durable Objects",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}
